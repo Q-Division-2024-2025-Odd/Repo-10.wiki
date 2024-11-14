@@ -3,7 +3,6 @@
    Constraints are the limitations or restrictions within which the project must operate. They can influence scope, budget, timelines, or resources and must be addressed to define feasible solutions. This section expands on the constraints outlined in Version 1.1, with added specificity to guide the solution framework.
 
  **2. Types of Constraints:**
----
  **A. Resource Constraints:**
    - **Budget Limitations**: The maximum financial resources allocated to this project. Include any known budget restrictions or funding conditions, and outline any cost-saving requirements.
    - **Personnel Constraints**: The availability, skill levels, and capacity of team members. Identify if there are any specific skills lacking in the current team that might impact progress.
@@ -32,8 +31,5 @@
    - **Prioritizing Constraints**: Rank the constraints based on their potential impact on project success and flexibility.
    - **Constraint Mitigation Plan**: Identify preliminary ideas or strategies to work around or lessen the impact of each constraint. For example, budgeting contingencies, training staff on required skills, or establishing regular checkpoints with external vendors.
 
-     **4. Stakeholder Communication on Constraints:**
-   - **Documentation and Transparency**: Share these constraints with key stakeholders to ensure full visibility and alignment. 
- 
 
 
