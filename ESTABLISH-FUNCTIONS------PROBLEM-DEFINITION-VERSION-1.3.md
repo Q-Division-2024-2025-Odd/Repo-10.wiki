@@ -41,7 +41,7 @@
       - **Requirements**: API-friendly architecture for integration with other security systems, modular design for easy expansion, and cloud compatibility if required.
 
    3. **User Notifications and Reminders**  
-      - **Description**: Enable optional notifications for users, such as access confirmations or reminders for required actions (e.g., password updates).
+      - **Description**: Enable optional notifications for users, such as access confirmations or reminders for required actions (ex: password updates).
       - **Requirements**: Configurable notifications by users or administrators, with options for email, SMS, or app-based alerts.
 
    4. **Audit Trails and Compliance Reporting**  
@@ -59,6 +59,7 @@
 
  **4. Stakeholder Review and Validation:**
    - **Functionality Validation**: Present these functional specifications to key stakeholders to ensure that requirements align with LOCK’s security and operational needs.
+
   
 
 
