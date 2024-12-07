@@ -5,3 +5,21 @@ SOLENOID
 1.![S3](https://github.com/user-attachments/assets/7b4235b8-7548-4b67-bd1c-cd724085959c)
 
 2.![S4](https://github.com/user-attachments/assets/80e6de8d-2954-49d0-9380-90c1030e2f5d)
+
+3.
+![S2](https://github.com/user-attachments/assets/633afd55-9283-407d-b0ca-6d7ce7b297f9)
+
+4.
+![SOLENOID 1](https://github.com/user-attachments/assets/8dbf4905-c5c9-4909-9e1c-ba55653f1fee)
+5.
+![SOLENOID 1](https://github.com/user-attachments/assets/b11dbaab-c68f-4622-b965-f92da0ac8766)
+
+**RELAY
+![relay](https://github.com/user-attachments/assets/2d16259a-8fca-4e6b-a253-cd277d99dbb8)
+
+**REFID
+![refid](https://github.com/user-attachments/assets/19427509-993b-4225-b168-cd03c822a27f)
+
+**ADOPTER
+![ADOPTER](https://github.com/user-attachments/assets/89d1ad04-caf7-446a-b62f-e989c176723d)
+
