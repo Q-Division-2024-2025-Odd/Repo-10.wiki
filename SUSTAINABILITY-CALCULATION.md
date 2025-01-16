@@ -8,3 +8,5 @@
 |Acrylic sheet|2|5|4.5|0.5|1.125*10^-5|0.022|117|5.148|
 |Nylon rod|1|2| |0.5|0.393*10^-6|0.00542|135|0.73|
 |Nylon rod|1|4| |1|0.314*10^-6|0.0043|135|0.580|
+
+Instead of using Acrylic sheet which is 117MJ/Kg of unit embodied energy we can use polypropylene of material which is having 64MJ/Kg
